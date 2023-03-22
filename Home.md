@@ -76,28 +76,11 @@ In short, Digital Defiance is a group of software engineers who are defying the 
 
 * [https://github.com/orgs/Digital-Defiance/people](https://github.com/orgs/Digital-Defiance/people)
 * [https://github.com/Digital-Defiance/Digital-Defiance/wiki/Contributors](https://github.com/Digital-Defiance/Digital-Defiance/wiki/Contributors)
-* Board Members
-  * <https://github.com/Digital-Defiance/Digital-Defiance/wiki/Board-Members>
-  * Jessica Mulein: Chief Operating Officer
-  * Rui Campos: Title TBD
-
-* Co-Founders
-  * More than contributors, [BDisp](https://github.com/orgs/Digital-Defiance/people/BDisp) and [Rui Campos](https://github.com/orgs/Digital-Defiance/people/RuiFilipeCampos) are co-founders of this organization.
+* [Contributing Members](https://digitaldefiance.org/team/)
+* [Board Members](https://github.com/Digital-Defiance/Digital-Defiance/wiki/Board-Members)
 
 # Projects Under Development
 
 * [https://github.com/orgs/Digital-Defiance/projects/1](https://github.com/orgs/Digital-Defiance/projects/1)
   * [HACC](https://github.com/Blazor-Console/HACC) HTML5 ANSI Console Canvas: A Blazor WebAssembly Component
 * [https://github.com/Digital-Defiance/Duality-Social](https://github.com/Digital-Defiance/Duality-Social) Duality Social experimental network
-
------
-
-# [Partners and Donors](https://github.com/Digital-Defiance/Digital-Defiance/wiki/Partners-and-Donors)
-
-* Microsoft and [GitHub](https://support.github.com/contact/nonprofit) have given us non-profit status, including unlimited Team accounts.
-* [Jessica Mulein](mailto:jessica@mulein.com) provides most of the business licensing, software and accounting subscriptions, domain name and other fees associated with running the group.
-* [Studio 3T](https://studio3t.com/discount/) has graciously given us a 50% discount on all licenses. We presently own one 'Ultimate' seat.
-* [Codacy](https://app.codacy.com/organizations/gh/Digital-Defiance) is free for Open Source and measures code quality similar to Dependabot
-* [MongoDB](https://www.mongodb.com/startups) has graciously given us a $500 credit good for one year to help bootstrap our projects, including a site for the guild itself.
-  * If you need a MongoDB database for your project, run it by the [Board](https://github.com/Digital-Defiance/Digital-Defiance/wiki/Board-Members) for approval and we’ll get you the access you need. We have a limited credit / budget ($500 one time grant).Please make use of the Free Sandbox tier. We’ll add you to our organization.
-* [Atlassian](https://atlassian.com/) provides free hosting up to 10 licenses.
