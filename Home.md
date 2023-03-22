@@ -68,7 +68,7 @@ In short, Digital Defiance is a group of software engineers who are defying the 
 
 ### Reddit
 
-* [https://www.reddit.com/r/DigitalRebellion](https://www.reddit.com/r/DigitalRebellion)
+* [https://www.reddit.com/r/DigitalDefiance](https://www.reddit.com/r/DigitalDefiance/comments/11y3rvu/welcome_to_the_digital_defiance/)
 
 -----
 
